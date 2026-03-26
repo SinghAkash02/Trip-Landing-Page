@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Landing Page</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="logo-32.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <header>
+            <a href="#" class="logo">Travel</a>
+            <div class="toggle" onclick="toggleMenu();"></div>
+        </header>
+        <div class="content">
+            <h2>Dream<br>Trip</h2>
+        </div>
+        <div class="play" onclick="video();">
+            <img src="play.png" alt=""><span>Play Video</span>
+        </div>
+        <ul class="sci">
+            <li><a href="#"><img src="facebook (1).png" alt=""></a></li>
+            <li><a href="#"><img src="twitter (1).png" alt=""></a></li>
+            <li><a href="#"><img src="instagram (1).png" alt=""></a></li>
+        </ul>
+        <div class="navigation" onclick="toggleMenu();">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Booking</a></li>
+                <li><a href="#">Tour</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Conatct</a></li>
+                
+            </ul>
+        </div>
+    </section>
+    <div class="trailer">
+        <video src="clip.mp4" controls="true"></video>
+        <img src="close.png" class="close" alt="" onclick="video();">
+    </div>
+    <script>
+        function toggleMenu()
+        {
+            const menu = document.querySelector('.toggle');
+            const navigation = document.querySelector('.navigation');
+            menu.classList.toggle('active');
+            navigation.classList.toggle('active');
+        }
+        function video()
+        {
+            const trailer = document.querySelector('.trailer');
+            trailer.classList.toggle('active');
+            const video = document.querySelector('video');
+            video.currentTime = 0;
+            video.pause();
+        }
+    </script>
+</body>
+</html>
